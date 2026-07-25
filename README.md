@@ -25,7 +25,13 @@ This extension exposes a single function: `battery_info()` which returns an arra
 
 The easiest way to install the extension is using **PIE (PHP Installer for Extensions)**.
 
-If you don't have PIE installed yet, you can install it globally:
+If you don't have PIE installed yet, you can install it globally via Composer:
+
+```sh
+composer global require php/pie
+```
+
+Alternatively, you can download the standalone PHAR:
 
 ```sh
 curl -sSLO https://github.com/php/pie/releases/latest/download/pie.phar
