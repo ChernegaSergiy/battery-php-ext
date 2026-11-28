@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-single.svg)](https://stand-with-ukraine.pp.ua)
+
 # battery_info PHP extension
 
 [![Latest Stable Version](https://img.shields.io/packagist/v/chernegasergiy/battery-info.svg?label=Packagist&logo=packagist)](https://packagist.org/packages/chernegasergiy/battery-info)
