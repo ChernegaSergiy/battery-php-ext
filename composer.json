@@ -2,8 +2,8 @@
     "name": "chernegasergiy/battery-info",
     "description": "Cross-platform PHP extension for retrieving battery level and charging status (Linux, macOS, Windows, Android).",
     "type": "php-ext",
-    "keywords": ["battery", "info", "status", "extension", "android", "sysfs", "jni"],
     "license": "LicenseRef-CSSM-Unlimited-2.0",
+    "keywords": ["battery", "info", "status", "extension", "android", "sysfs", "jni"],
     "authors": [
         {
             "name": "Serhii Cherneha",
