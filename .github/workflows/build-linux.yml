@@ -2,9 +2,9 @@ name: Build Linux
 
 on:
   push:
-    branches: [ main ]
+    branches: [ "main", "epic/**", "feature/**", "fix/**", "refactor/**" ]
   pull_request:
-    branches: [ main ]
+    branches: [ "main", "epic/**" ]
 
 env:
   EXT_NAME: battery_info
