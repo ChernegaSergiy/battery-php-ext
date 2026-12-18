@@ -13,9 +13,7 @@
     "require": {
         "php": ">=8.0"
     },
-    "extra": {
-        "pie": {
-            "extension-name": "battery_info"
-        }
+    "php-ext": {
+        "extension-name": "battery_info"
     }
 }
